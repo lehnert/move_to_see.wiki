@@ -1,14 +1,16 @@
 # Ubuntu 20.04 LTS
 
+These instructions assume a fresh Ubuntu 20.04 installation; if this is not the case, please examine the contents of `MTS3D_setup.sh` to ensure that it does not overwrite anything vital.
+
 1. Place `harvey.py`, `pyrep_setup.sh`, and `MTS3D_setup.sh` in your
 desired installation directory (CoppeliaSim, PyRep, and Move to See
 will all be installed in this directory).
 2. Edit the `COPPELIASIM_ROOT` variable in `pyrep_setup.sh` to reflect where
-you are installing the project code.
+you are installing Move to See.
 3. Run `source pyrep_setup.sh`.
-4. Run `./MTS3D_setup.sh` and enter your password when prompted. This will
-(sudo apt) update and upgrade your Ubuntu installation and install the
-packages and python libraries required to run the project code.
+4. Run `sudo apt update`.
+5. Run `./MTS3D_setup.sh` and enter your password when prompted. This will
+ install the packages and python libraries required to run the project code.
 5. Test successful installation by running `test_move_to_see_pyrep.py` in
 `move_to_see/move_to_see/scripts` using python.
 
